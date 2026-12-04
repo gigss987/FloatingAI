@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FloatingAI</string>
+    <string name="a11y_desc">Dipakai FloatingAI untuk mengetuk opsi jawaban di layar saat kamu menekan tombol Jawab.</string>
+</resources>
